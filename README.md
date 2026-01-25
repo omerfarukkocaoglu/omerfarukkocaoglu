@@ -34,4 +34,4 @@ A high-precision digital distance measurement system designed on Basys 3 FPGA us
 ---
 
 ### 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)]([https://www.linkedin.com/in/omer-faruk-kocaoglu/](https://www.linkedin.com/in/ömer-faruk-kocaoğlu-918442246/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/%C3%B6mer-faruk-kocao%C4%9Flu-918442246/)
