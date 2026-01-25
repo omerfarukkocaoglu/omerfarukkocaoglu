@@ -18,7 +18,7 @@ I love bridging the gap between hardware and software. Currently focusing on **F
 ---
 
 ### 🔭 Featured Project
-**[🚗 FPGA Based Parking Sensor System](https://github.com/omerfkocaoglu/FPGA-Parking-Sensor)**
+**[🚗 FPGA Based Parking Sensor System](https://github.com/omerfarukkocaoglu/FPGA-Parking-Sensor)**
 A high-precision digital distance measurement system designed on Basys 3 FPGA using VHDL.
 * **Tech Stack:** VHDL, Xilinx Vivado, HC-SR04
 * **Key Features:** 0.01cm precision, Real-time FSM Control, Adaptive Warning System.
@@ -27,8 +27,8 @@ A high-precision digital distance measurement system designed on Basys 3 FPGA us
 
 ### 📊 GitHub Stats
 <div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=omerfkocaoglu&show_icons=true&theme=radical&hide_border=true" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omerfkocaoglu&layout=compact&theme=radical&hide_border=true" height="150" alt="languages graph"  />
+  <img src="https://github-readme-stats.vercel.app/api?username=omerfarukkocaoglu&show_icons=true&theme=radical&hide_border=true" height="150" alt="stats graph"  />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omerfarukkocaoglu&layout=compact&theme=radical&hide_border=true" height="150" alt="languages graph"  />
 </div>
 
 ---
