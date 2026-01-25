@@ -45,9 +45,9 @@ The project is deployed on the **Digilent Basys 3** board.
 ## 👥 Team Members
 [cite_start]This project was developed by **Group 4** as part of the EE2003 Digital Design course[cite: 5, 7]:
 * **Canberk Suner** (System Architecture & VHDL)
-* **Yusuf Polat** (Simulation & Verification)
+* **Ömer Faruk Kocaoğlu** (Simulation & Verification)
 * **Resul Argın** (Hardware Integration)
-* **Ömer Faruk Kocaoğlu** (Documentation & Presentation)
+* **Yusuf Polat** (Documentation & Presentation)
 
 ## 📄 Documentation
 For a detailed explanation of the wiring, state diagrams, and simulation results, please refer to the full project report:
