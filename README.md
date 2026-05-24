@@ -48,7 +48,6 @@ A high-precision digital distance measurement system designed on Basys 3 FPGA.
   <img src="https://gh-stats.com/api?username=omerfarukkocaoglu&show_icons=true&theme=radical&hide_border=true" height="150" alt="stats graph" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omerfarukkocaoglu&layout=compact&theme=radical&hide_border=true&v=1" height="150" alt="languages graph" />
 </p>
-
 ---
 
 ### 📫 Connect with Me
