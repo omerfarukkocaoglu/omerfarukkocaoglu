@@ -1,53 +1,62 @@
-### Hi there, I'm Ömer Faruk! 👋
+# Ömer Faruk Kocaoğlu
 
-I'm a 2nd-year **Electrical & Electronics Engineering** student at **Marmara University**, passionate about Embedded Systems, Digital Design, and Power Electronics.
+**Electrical & Electronics Engineering student at Marmara University**
 
-I love bridging the gap between hardware and software. Currently focusing on **Autonomous Vehicles (UGVs)**, **ESP32 & Raspberry Pi Development**, and **FPGA (VHDL)**.
+Embedded systems · FPGA / VHDL · Hardware prototyping
 
----
+I work on microcontroller firmware, digital design and electronics projects, from circuit construction to simulation and mechanical integration.
 
-### 🛠️ Languages & Tools
-![C](https://img.shields.io/badge/-C-00599C?&logo=c&logoColor=white&style=flat)
-![C++](https://img.shields.io/badge/-C%2B%2B-00599C?logo=c%2B%2B&logoColor=white&style=flat)
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white)
-![VHDL](https://img.shields.io/badge/-VHDL-000?&logo=vhdl&logoColor=white&style=flat)
-![MATLAB](https://img.shields.io/badge/-MATLAB-orange?logo=mathworks&logoColor=white&style=flat)
-<br>
-![ESP32](https://img.shields.io/badge/-ESP32-000000?logo=espressif&logoColor=white&style=flat)
-![Raspberry Pi](https://img.shields.io/badge/-Raspberry%20Pi-A22846?logo=raspberry-pi&logoColor=white&style=flat)
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?logo=arduino&logoColor=white&style=flat)
-![FPGA](https://img.shields.io/badge/-FPGA-orange?style=flat)
-![Vivado](https://img.shields.io/badge/-Xilinx%20Vivado-red?style=flat)
-![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=flat)
+[LinkedIn](https://www.linkedin.com/in/%C3%B6mer-faruk-kocao%C4%9Flu-918442246/) · [All repositories](https://github.com/omerfarukkocaoglu?tab=repositories)
 
----
+## Selected projects
 
-### 🔭 Featured Projects
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<h3><a href="https://github.com/omerfarukkocaoglu/atmega8-led-tree">ATmega8 LED Tree Lamp</a></h3>
+<a href="https://github.com/omerfarukkocaoglu/atmega8-led-tree">
+<img src="https://raw.githubusercontent.com/omerfarukkocaoglu/atmega8-led-tree/main/media/photos/tree-lamp-hero.jpg" height="200" alt="Hand-built ATmega8 LED tree lamp">
+</a>
+</td>
+<td width="50%" align="center" valign="top">
+<h3><a href="https://github.com/omerfarukkocaoglu/FPGA-Parking-Sensor">FPGA Parking Sensor</a></h3>
+<a href="https://www.youtube.com/watch?v=HMlnp5bxW-0">
+<img src="https://img.youtube.com/vi/HMlnp5bxW-0/0.jpg" height="200" alt="FPGA parking sensor project demonstration">
+</a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+A USB-powered lamp with a hand-wired 30-LED matrix, seven animation modes, interrupt-driven PWM, ADC brightness control and EEPROM mode memory.
+<br><br>
+<code>ATmega8A</code> <code>AVR C/C++</code> <code>SolidWorks</code> <code>3D printing</code>
+<br><br>
+<a href="https://github.com/omerfarukkocaoglu/atmega8-led-tree">Source, hardware & CAD</a> · <a href="https://github.com/omerfarukkocaoglu/atmega8-led-tree/blob/main/media/video/demo-short.mp4">Demo</a>
+</td>
+<td valign="top">
+An HC-SR04 distance-sensing system on the Basys 3 FPGA, with a VHDL state machine, display outputs and audible warnings.
+<br><br>
+Team project for EE2003 Digital Design. <strong>My contribution: simulation.</strong>
+<br><br>
+<code>VHDL</code> <code>Basys 3</code> <code>Vivado</code> <code>HC-SR04</code>
+<br><br>
+<a href="https://github.com/omerfarukkocaoglu/FPGA-Parking-Sensor">Source & report</a> · <a href="https://www.youtube.com/watch?v=HMlnp5bxW-0">Demo</a>
+</td>
+</tr>
+</table>
 
-**[🤖 ZILANT Autonomous Ground Vehicle (TEKNOFEST Robolig)](#)**
-Led the power electronics and electronic subsystem design for an autonomous UGV.
-* **Tech Stack:** ESP32-S3, ESP-NOW, C++, PCA9685, BTS7960
-* **Key Features:** Low-latency wireless comms, 6WD control, custom power distribution & isolation.
+## Tools I work with
 
-**[🧮 Derivative-Based Autonomous Risk Analysis System](#)**
-A mathematical prediction model to autonomously trigger physical safety barriers in collision scenarios.
-* **Tech Stack:** Python, Raspberry Pi, Servo Motors
-* **Key Features:** Custom low-latency derivative calculations (f'(x)), real-time physical barrier deployment.
+| Area | Languages, platforms and tools |
+|---|---|
+| Embedded systems | C/C++, AVR / ATmega8A, ESP32, Arduino / MiniCore |
+| Digital design | VHDL, Basys 3, Vivado, simulation |
+| Electronics & mechanical design | LTspice, perfboard prototyping, SolidWorks, 3D printing |
+| Additional tools | Python, MATLAB, Java, Raspberry Pi, Git |
 
-**[🚗 FPGA Based Parking Sensor System](https://github.com/omerfarukkocaoglu/FPGA-Parking-Sensor)**
-A high-precision digital distance measurement system designed on Basys 3 FPGA.
-* **Tech Stack:** VHDL, Xilinx Vivado, HC-SR04
-* **Key Features:** 0.01cm precision, Real-time FSM Control, Adaptive Warning System.
+## Additional engineering work
 
----
+- **ZILANT autonomous ground vehicle — TEKNOFEST Robolig:** power electronics and electronic subsystem design, ESP32-S3 / ESP-NOW communication, 6WD control and power distribution.
+- **Derivative-based risk analysis:** Python and Raspberry Pi work combining a prediction model with servo-operated physical safety barriers.
 
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://gh-stats.com/api?username=omerfarukkocaoglu&show_icons=true&theme=radical&hide_border=true" height="150" alt="stats graph" />
-</p>
----
-
-### 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/%C3%B6mer-faruk-kocao%C4%9Flu-918442246/)
+My interests include embedded control, robotics, digital design and power electronics.
