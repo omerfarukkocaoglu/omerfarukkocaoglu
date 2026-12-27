@@ -15,19 +15,32 @@ The first enclosure took four screws to open. I gave the battery its own door an
 
 **[Assemble the camera in 3D · TR / EN](https://omerfarukkocaoglu.github.io/Snap32/)** &nbsp; · &nbsp; [Firmware](https://github.com/omerfarukkocaoglu/Snap32/tree/main/firmware) &nbsp; · &nbsp; [Electronics](https://github.com/omerfarukkocaoglu/Snap32/tree/main/hardware) &nbsp; · &nbsp; [CAD & print files](https://github.com/omerfarukkocaoglu/Snap32/tree/main/mechanical)
 
-## [ATmega8 LED Tree Lamp](https://github.com/omerfarukkocaoglu/atmega8-led-tree) · 30 LEDs, seven animations
+## More projects
 
-<a href="https://github.com/omerfarukkocaoglu/atmega8-led-tree"><img src="https://raw.githubusercontent.com/omerfarukkocaoglu/atmega8-led-tree/main/media/photos/tree-lamp-hero.jpg" alt="Hand-wired LED tree lamp" width="100%"></a>
-
-I soldered a **5 × 6 LED matrix** by hand and programmed the ATmega8A through an ESP32-S3. Timer1 interrupts drive the scan, a potentiometer sets the brightness through the ADC, and EEPROM remembers the last animation after power-off.
-
-**[Open the project](https://github.com/omerfarukkocaoglu/atmega8-led-tree)** &nbsp; · &nbsp; [24-second demo](https://github.com/omerfarukkocaoglu/atmega8-led-tree/blob/main/media/video/demo-short.mp4) &nbsp; · &nbsp; [Circuit diagram](https://github.com/omerfarukkocaoglu/atmega8-led-tree/blob/main/hardware/schematics/complete-circuit-reference.pdf) &nbsp; · &nbsp; [Türkçe](https://github.com/omerfarukkocaoglu/atmega8-led-tree/blob/main/README.tr.md)
-
-## [FPGA Parking Sensor](https://github.com/omerfarukkocaoglu/FPGA-Parking-Sensor) · Digital design
-
-Our team built a parking sensor on a **Basys 3 FPGA**. A VHDL state machine processes HC-SR04 ultrasonic measurements and drives the displays and buzzer. I worked on logic simulation and timing constraints in Vivado.
-
-**[VHDL & project report](https://github.com/omerfarukkocaoglu/FPGA-Parking-Sensor)** &nbsp; · &nbsp; [Watch the demo](https://www.youtube.com/watch?v=HMlnp5bxW-0)
+<table>
+<tr>
+<td width="50%" align="center"><strong><a href="https://github.com/omerfarukkocaoglu/atmega8-led-tree">ATmega8 LED Tree Lamp</a></strong></td>
+<td width="50%" align="center"><strong><a href="https://github.com/omerfarukkocaoglu/FPGA-Parking-Sensor">FPGA Parking Sensor</a></strong></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="middle"><a href="https://github.com/omerfarukkocaoglu/atmega8-led-tree"><img height="176" src="https://raw.githubusercontent.com/omerfarukkocaoglu/atmega8-led-tree/main/media/photos/tree-lamp-hero.jpg" alt="Hand-wired ATmega8A LED tree lamp"></a></td>
+<td width="50%" align="center" valign="middle"><a href="https://github.com/omerfarukkocaoglu/FPGA-Parking-Sensor"><img height="176" src="https://img.youtube.com/vi/HMlnp5bxW-0/0.jpg" alt="Basys 3 FPGA parking sensor demo"></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><code>ATmega8A</code> <code>AVR C/C++</code> <code>PWM</code></p>
+I hand-wired 30 LEDs in a 5 × 6 matrix and programmed seven animations. A dial controls brightness, and EEPROM remembers the last mode.
+</td>
+<td width="50%" valign="top">
+<p><code>Basys 3</code> <code>VHDL</code> <code>Vivado</code></p>
+Our team used an HC-SR04 sensor to trigger visual and audible parking alerts. I worked on logic simulation and timing constraints in Vivado.
+</td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/omerfarukkocaoglu/atmega8-led-tree">Project</a> · <a href="https://github.com/omerfarukkocaoglu/atmega8-led-tree/blob/main/media/video/demo-short.mp4">Demo</a> · <a href="https://github.com/omerfarukkocaoglu/atmega8-led-tree/blob/main/hardware/schematics/complete-circuit-reference.pdf">Circuit</a> · <a href="https://github.com/omerfarukkocaoglu/atmega8-led-tree/blob/main/README.tr.md">TR</a></td>
+<td align="center"><a href="https://github.com/omerfarukkocaoglu/FPGA-Parking-Sensor">Project</a> · <a href="https://www.youtube.com/watch?v=HMlnp5bxW-0">Demo</a> · <a href="https://github.com/omerfarukkocaoglu/FPGA-Parking-Sensor/blob/main/docs/Group4ProjectReport.pdf">Report</a></td>
+</tr>
+</table>
 
 ## Engineering experience
 
