@@ -1,56 +1,48 @@
-# Ömer Faruk Kocaoğlu
+![Ömer Faruk Kocaoğlu · Electrical and Electronics Engineering student at Marmara University, Istanbul](assets/workbench.svg)
 
-**Electrical & Electronics Engineering student at Marmara University**
+<p align="center"><a href="https://omerfarukkocaoglu.github.io/Snap32/"><strong>Explore Snap32 in 3D</strong></a> &nbsp; · &nbsp; <a href="https://github.com/omerfarukkocaoglu/atmega8-led-tree">LED Tree</a> &nbsp; · &nbsp; <a href="https://github.com/omerfarukkocaoglu/FPGA-Parking-Sensor">FPGA Parking Sensor</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/%C3%B6mer-faruk-kocao%C4%9Flu-918442246/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://github.com/omerfarukkocaoglu?tab=repositories">All repositories</a></p>
 
-Embedded systems · FPGA / VHDL · Hardware prototyping
+I’m **Ömer**, a third-year Electrical and Electronics Engineering student at **Marmara University** in Istanbul. I like building things I can hold, test and take apart. Sometimes that means debugging a display. Sometimes it means reprinting a camera body because the battery holder is a few millimeters too long.
 
-I build embedded devices and digital circuits. My favorite part is getting the firmware, electronics and mechanical design to work together in a physical prototype.
+## [Snap32](https://github.com/omerfarukkocaoglu/Snap32) · A pocket camera with one button
 
-[LinkedIn](https://www.linkedin.com/in/%C3%B6mer-faruk-kocao%C4%9Flu-918442246/) · [All repositories](https://github.com/omerfarukkocaoglu?tab=repositories)
+<a href="https://omerfarukkocaoglu.github.io/Snap32/"><img width="49%" src="https://raw.githubusercontent.com/omerfarukkocaoglu/Snap32/main/assets/top.webp" alt="Snap32 shutter, USB-C port and lens"></a>
+<a href="https://github.com/omerfarukkocaoglu/Snap32/tree/main/mechanical"><img width="49%" src="https://raw.githubusercontent.com/omerfarukkocaoglu/Snap32/main/assets/inside.webp" alt="Camera electronics, wiring and printed retainers"></a>
 
-## Featured project · [Snap32](https://github.com/omerfarukkocaoglu/Snap32)
+I built Snap32 around an **ESP32-CAM** and an **OV3660** sensor. A single button controls the shutter and menu. The 240 × 240 LCD doubles as a viewfinder and playback screen. Wi-Fi stays off until I want to review shots on my phone or update the firmware.
 
-[![Snap32 pocket camera with a 3D-printed enclosure and single shutter button](https://raw.githubusercontent.com/omerfarukkocaoglu/Snap32/main/assets/top.webp)](https://omerfarukkocaoglu.github.io/Snap32/)
+The first enclosure took four screws to open. I gave the battery its own door and mounted the display and camera on separate retainers. Now a battery change leaves the lens alignment intact.
 
-I built a pocket camera around an ESP32-CAM and an OV3660 sensor. A single button controls shooting and menu navigation. The rear LCD lets me frame and review a shot, and the camera serves its own web interface over local Wi-Fi.
+**[Assemble the camera in 3D · TR / EN](https://omerfarukkocaoglu.github.io/Snap32/)** &nbsp; · &nbsp; [Firmware](https://github.com/omerfarukkocaoglu/Snap32/tree/main/firmware) &nbsp; · &nbsp; [Electronics](https://github.com/omerfarukkocaoglu/Snap32/tree/main/hardware) &nbsp; · &nbsp; [CAD & print files](https://github.com/omerfarukkocaoglu/Snap32/tree/main/mechanical)
 
-One mechanical challenge was keeping the lens aligned while making the battery easy to reach. Separate retainers hold the camera and display in place, so the battery door opens without disturbing either board.
+## [ATmega8 LED Tree Lamp](https://github.com/omerfarukkocaoglu/atmega8-led-tree) · 30 LEDs, seven animations
 
-**[Explore the interactive 3D assembly · TR / EN](https://omerfarukkocaoglu.github.io/Snap32/)** · [Preview firmware](https://github.com/omerfarukkocaoglu/Snap32/tree/main/firmware) · [CAD and print files](https://github.com/omerfarukkocaoglu/Snap32/tree/main/mechanical)
+<a href="https://github.com/omerfarukkocaoglu/atmega8-led-tree"><img src="https://raw.githubusercontent.com/omerfarukkocaoglu/atmega8-led-tree/main/media/photos/tree-lamp-hero.jpg" alt="Hand-wired LED tree lamp" width="100%"></a>
 
-## Other selected projects
+I soldered a **5 × 6 LED matrix** by hand and programmed the ATmega8A through an ESP32-S3. Timer1 interrupts drive the scan, a potentiometer sets the brightness through the ADC, and EEPROM remembers the last animation after power-off.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>ATmega8 LED Tree Lamp</h3>
-<p>A USB-powered lamp with a hand-wired 30-LED matrix, seven animation modes, interrupt-driven PWM, ADC brightness control and EEPROM mode memory.</p>
-<p><code>ATmega8A</code> <code>AVR C/C++</code> <code>SolidWorks</code> <code>3D printing</code></p>
-<p><strong>Repository currently private.</strong></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/omerfarukkocaoglu/FPGA-Parking-Sensor">FPGA Parking Sensor</a></h3>
-<p>An HC-SR04 distance-sensing system on the Basys 3 FPGA, with a VHDL state machine, display outputs and audible warnings.</p>
-<p>Team project for EE2003 Digital Design. <strong>My contribution: simulation.</strong></p>
-<p><code>VHDL</code> <code>Basys 3</code> <code>Vivado</code> <code>HC-SR04</code></p>
-<p><a href="https://github.com/omerfarukkocaoglu/FPGA-Parking-Sensor">Source & report</a> · <a href="https://www.youtube.com/watch?v=HMlnp5bxW-0">Demo</a></p>
-</td>
-</tr>
-</table>
+**[Open the project](https://github.com/omerfarukkocaoglu/atmega8-led-tree)** &nbsp; · &nbsp; [24-second demo](https://github.com/omerfarukkocaoglu/atmega8-led-tree/blob/main/media/video/demo-short.mp4) &nbsp; · &nbsp; [Circuit diagram](https://github.com/omerfarukkocaoglu/atmega8-led-tree/blob/main/hardware/schematics/complete-circuit-reference.pdf) &nbsp; · &nbsp; [Türkçe](https://github.com/omerfarukkocaoglu/atmega8-led-tree/blob/main/README.tr.md)
 
-## Tools I work with
+## [FPGA Parking Sensor](https://github.com/omerfarukkocaoglu/FPGA-Parking-Sensor) · Digital design
 
-| Area | Languages, platforms and tools |
-|---|---|
-| Embedded systems | C/C++, AVR / ATmega8A, ESP32 / ESP32-CAM, Arduino / MiniCore, ISP programming |
-| Digital design | VHDL, Basys 3, Vivado, simulation |
-| Hardware prototyping | Through-hole soldering, perfboard assembly, point-to-point wiring |
-| Electronics & mechanical design | LTspice, SolidWorks, 3D printing |
-| Additional tools | Python, MATLAB, Java, Raspberry Pi, Git |
+Our team built a parking sensor on a **Basys 3 FPGA**. A VHDL state machine processes HC-SR04 ultrasonic measurements and drives the displays and buzzer. I worked on logic simulation and timing constraints in Vivado.
 
-## Additional engineering work
+**[VHDL & project report](https://github.com/omerfarukkocaoglu/FPGA-Parking-Sensor)** &nbsp; · &nbsp; [Watch the demo](https://www.youtube.com/watch?v=HMlnp5bxW-0)
 
-- **ZILANT autonomous ground vehicle — TEKNOFEST Robolig:** power electronics and electronic subsystem design, ESP32-S3 / ESP-NOW communication, 6WD control and power distribution.
-- **Derivative-based risk analysis:** Python and Raspberry Pi work combining a prediction model with servo-operated physical safety barriers.
+## Engineering experience
 
-My interests include embedded control, robotics, digital design and power electronics.
+- **TÜMOSAN · R&D internship** — Worked on CAN bus communication between two STM32 boards and an ESP32, contributed to a web-based firmware update bootloader and designed a TouchGFX interface for the STM32F4 Discovery.
+- **ZILANT · TEKNOFEST Robolig** — Worked on power distribution and electronics for a six-wheel-drive ground vehicle with an ESP-NOW controller and a robotic arm.
+- **Collision risk prototype** — Used Python and a Raspberry Pi to connect a derivative-based risk model to a servo-operated barrier.
+
+## On my workbench
+
+| Area | Tools and techniques |
+| :--- | :--- |
+| Firmware | C/C++, STM32, ESP32, AVR, Arduino, MiniCore, CAN bus, SPI |
+| Digital design | VHDL, Vivado, Basys 3, logic simulation |
+| Electronics | LTspice, oscilloscope, multimeter, through-hole soldering |
+| Mechanical design | SOLIDWORKS, Fusion 360, Bambu Studio, 3D printing |
+| Software | Python, MATLAB, Simulink, Java, Git |
+
+Outside the lab, I enjoy running, tennis and swimming. I’m also a CMAS One-Star Diver.
